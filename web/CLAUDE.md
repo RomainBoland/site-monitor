@@ -33,7 +33,7 @@ Never move to the next step until the current one works and the developer says "
 
 - [x] 0.3 Placement of the new version: monorepo, `web/` folder ([001](docs/decisions/001-monorepo-web-folder.md))
 - [x] 0.4 Working rules and decision records folder
-- [ ] 0.5 Stack choices: package manager, server framework, MongoDB access, front-end build tool, test libraries, input validation
+- [ ] 0.5 Stack choices: ~~package manager~~ (npm + workspaces, [002](docs/decisions/002-npm-workspaces.md)), server framework, MongoDB access, front-end build tool, test libraries, input validation
 - [ ] 1. Minimal version
 - [ ] 2. Reliability
 - [ ] 3. Webhook alerts
@@ -45,6 +45,7 @@ Never move to the next step until the current one works and the developer says "
 | # | Decision |
 |---|---|
 | [001](docs/decisions/001-monorepo-web-folder.md) | New version in a `web/` folder of the existing repository |
+| [002](docs/decisions/002-npm-workspaces.md) | npm with workspaces (`server`, `client`), one lockfile, `npm ci` in CI and Docker |
 
 Each record is short: Context, Options, Decision, Consequences.
 
